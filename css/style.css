@@ -379,3 +379,156 @@
     background: #bea087;
 }
 /*NEWS end*/
+
+/*FOOTER start*/
+.footer{
+    margin-top:  250px;
+    width: 100%;
+    min-height: 400px;
+    background: #2e2124; 
+}
+.footer__wrapper{
+    gap: 35px;
+    position: relative;
+}
+.footer__logo{
+    position: absolute;
+    top:50px;
+    
+}
+.footer__logo img{
+    width: 180px;
+    height: 180px;
+    
+}
+.footer__about{
+    position: absolute;
+    color: white;
+    width: 300px;
+    top: 50px;
+    left: 25%;
+}
+.footer__about p{
+    font-size: 25px;
+}
+.footer__about ul{
+    margin-top: 20px;
+}
+.footer__about li{
+    font-size: 18px;
+    line-height: 2;
+}
+.footer__info{
+    position: absolute;
+    color: white;
+    width: 300px;
+    top: 50px;
+    left: 50%;
+}
+.footer__info p{
+    font-size: 25px;
+}
+.footer__info ul{
+    margin-top: 20px;
+}
+.footer__info li{
+    font-size: 18px;
+    line-height: 2;
+}
+.footer__contacts{
+    position: absolute;
+    text-align: right;
+    color: white;
+    top: 50px;
+    right: 0;
+    line-height: 2;
+}
+.footer__contacts p{
+    font-size: 25px;
+}
+.footer__contacts .number{
+    font-size: 35px;
+}
+.fa-brands{
+    color: #cbc7c8;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.apps{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 28px;
+}
+.apps img{
+    width: 200px;
+    height: 60px;
+    
+}
+.google__play{
+    position: relative;
+    width: 120px;
+    height: 40px;
+    background-color: black;
+    border-radius: 10px;
+    user-select: none;
+}
+.google__play .fa-google-play{
+    width: 20px;
+    height: 18px;
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+}
+.google__play span{
+    font-size: 12px;
+    position: absolute;
+    left: 30%;
+    bottom: 0;
+}
+.google__play .download{
+    color: #cbc7c8;
+    font-size: 8px;
+    margin-top: 6px;
+    margin-right:25px;
+    
+}
+.app__store{
+    position: relative;
+    width: 120px;
+    height: 40px;
+    background-color: black;
+    border-radius: 10px;
+    user-select: none;
+}
+.app__store .fa-apple{
+    font-size: 20px;
+    position: absolute;
+    left: 5px;
+    bottom: 10px;
+}
+.app__store span{
+    font-size: 12px;
+    position: absolute;
+    left: 30%;
+    bottom: 0;
+}
+.app__store .download{
+    color: #cbc7c8;
+    font-size: 8px;
+    margin-top: 6px;
+    margin-right:25px;
+}
+
+.footer__bottom {
+  padding: 15px 20px;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+.footer__bottom p {
+  margin-top: 340px;
+}
+/*FOOTER end*/
